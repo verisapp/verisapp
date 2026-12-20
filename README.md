@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Veris: private intelligence, public accountability" width="100%">
+  <img src="./banner.jpg" alt="Veris: Private AI. Verifiable actions." width="100%">
 </p>
 
 <h3 align="center">The trust layer for private AI agents that handle money</h3>
