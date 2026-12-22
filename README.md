@@ -17,7 +17,9 @@ Veris is advisory. It never holds keys or funds, and it can't stop a transaction
 
 ### Status
 
-Early access, in active development. Accounts are not open yet.
+Live at [verisproof.org](https://verisproof.org), and still in active development. Log in with your wallet: each account gets 5 free checks, then a check costs $0.05 in USDG.
+
+[Website](https://verisproof.org) · [Developer guide](https://verisproof.org/docs) · [X](https://x.com/verisproof)
 
 ### Open source
 
